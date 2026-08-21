@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="武汉行程">
+  <rect width="512" height="512" rx="96" fill="#0f7775"/>
+  <circle cx="372" cy="138" r="56" fill="#e5a535"/>
+  <path d="M90 314c58-74 120-70 175-10 51 55 101 54 157-4v99c-62 52-123 52-181-9-50-53-101-49-151 12z" fill="#fffdf8"/>
+  <path d="M110 203h292v36H110z" fill="#d9efea"/>
+  <path d="M146 203v-45h36v45m54 0v-76h40v76m54 0v-45h36v45" fill="none" stroke="#fffdf8" stroke-width="20" stroke-linejoin="round"/>
+</svg>
